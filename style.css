@@ -1,0 +1,212 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Poppins', sans-serif;
+}
+.container{
+    width: 100%;
+    height: auto;
+    background: #FEFCFB;
+ 
+} 
+ .container .header{
+    max-width: 1170px;
+    max-height: 114px;
+    background: #FEFCFB;
+    margin: 0% auto;
+ 
+}
+.container .header .content_header{
+    max-width: 1204px;
+   max-height: 50px; 
+   margin-top: 32px;
+   margin-bottom: 32px;
+  display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+.container .header .content_header .logo{
+    max-width: 146px;
+    max-height: 24px;
+    font-size: 24px;
+    font-weight: 700;
+    display: flex;
+    align-items: center;
+}
+.container .header .content_header .navbar{
+  display: flex;
+  gap: 32px;
+}
+.container .header .content_header .navbar a{
+    text-decoration: none;
+  font-size: 16px;
+  font-weight: 400;
+  color: #222222;
+}
+.container .header .content_header .navbar a:hover{
+    color: #FF7A00;
+}
+.container .header .content_header .btn_login_signup{
+    gap: 56px;
+    display: flex;
+    align-items: center;
+}
+.container .header .content_header .btn_login_signup .btn_login{
+    font-size: 16px;
+    font-weight: 600;
+    color: #000000;
+    background: #FEFCFB;
+    border: none;
+    cursor: pointer;
+}
+.container .header .content_header .btn_login_signup .btn_signup{
+    min-width: 160px;
+    min-height: 50px;
+    font-size: 16px;
+    font-weight: 600;
+    color: #fff;
+    background: #000000;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
+.container .center{
+    max-width: 1204px;
+    max-height: 626px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin: 0% auto;
+}
+.container .center .left{
+    margin-top: 96px;
+    max-width: 521px;
+    max-height: 427px;
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    justify-content: center;
+    gap: 45px;
+}
+.container .center .left .text{
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    justify-content: center;
+    gap: 32px;
+}
+.container .center .left .text .title{
+    font-family: "Volkhov", serif;
+    font-size: 56px;
+    font-weight: 700;
+    color: #000000;
+    line-height: 70px;
+}
+.container .center .left .text .description{
+    font-family: "Inter", sans-serif;
+    font-size: 20px;
+    font-weight: 500;
+    color: #666666;
+    line-height: 40px;
+}
+.container .center .left .btn_Discover_Now{
+    min-width: 165px;
+    min-height: 60px;
+    font-size: 18px;
+    font-weight: 500;
+    line-height: 32px;
+    color: #fff;
+    background: #000000;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
+.container .center .right{
+    max-width: 643px;
+    max-height: 626px;
+    position: relative;
+}
+.container .footer{
+     max-width: 1024px;
+    max-height: 124px;
+    margin: 0% auto;
+     margin-top: 15px;
+     margin-bottom: 39px;
+    background: #FFFFFF;
+    border-radius: 10px;
+    display: flex;
+    align-items: center;
+    margin-top: 15px;
+    box-shadow: 0px 2px 80px 2px rgba(0, 0, 0, 0.06);
+}
+.container .footer .content_footer{
+    margin: 0% auto;
+    margin-top: 32px;
+    margin-bottom: 32px;
+    min-width: 880px;
+    min-height: 60px;
+    display: flex;
+    align-items: center;
+   justify-content: space-between;
+    gap: 80px;
+}
+.container .footer .content_footer .location{
+    min-width: 175px;
+    min-height: 52px;
+    display: flex;
+    align-items: center;
+   justify-content: space-between;
+   gap: 11px;
+}
+.container .footer .content_footer .location .title_location{
+   font-weight: 500;
+   font-size: 16px;
+   color: #222222;
+
+}
+.container .footer .content_footer .content_location{
+  font-weight: 400;
+  font-size: 12px;
+   color: #666666;
+   display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+   gap: 10px;
+}
+
+.container .footer .content_footer .Date, .Guest{
+    min-width: 150px;
+    min-height: 52px;
+    display: flex;
+    align-items: center;
+   justify-content: space-between;
+   gap: 20px;
+}
+.container .footer .content_footer  .Date .title_Date, .Guest .title_Guest{
+   font-weight: 500;
+   font-size: 16px;
+   color: #222222;
+
+}
+.container .footer .content_footer .content_Date, .content_Guest{
+  font-weight: 400;
+  font-size: 12px;
+   color: #666666;
+   display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 10px;
+}
+.container .footer .content_footer .btn_Explore_Now{
+    min-width: 165px;
+    min-height: 60px;
+    font-size: 18px;
+    font-weight: 500;
+    line-height: 32px;
+    color: #fff;
+    background: #000000;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
